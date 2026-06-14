@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Earthnest Studio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script> 
+
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="index.html" aria-label="Earthnest Studio Home">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Earthnest Logo" class="navbar-logo d-inline-block align-top">
+      Earthnest Studio
+      <span class="tagline d-block">Nature’s Artistry for Your Home</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="collections.php">Collections</a></li>
+        <li class="nav-item"><a class="nav-link" href="wall-art.php">Wall Art</a></li>
+        <li class="nav-item"><a class="nav-link" href="sculptures.php">Sculptures</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <!-- Read Aloud Feature integrated into menu to prevent orphan spacing -->
+        <li class="nav-item">
+          <button class="btn btn-outline-light btn-sm navbar-listen-btn" onclick="speakText('main')" aria-label="Read page content aloud">
+            🔊 Listen
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="container main-content-wrap">
+      <!-- SLIDESHOW -->
+      <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <!-- dots -->
+        <div class="carousel-indicators">
+          <button data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <!-- images -->
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Images/Home_page/cozy_living.png" class="d-block w-100" alt="Cozy living room with warm wooden accents, plush seating, green plants, and natural light creating a calm inviting atmosphere">
+          </div>
+          <div class="carousel-item">
+            <img src="Images/Home_page/modern_living.png" class="d-block w-100" alt="Modern living room with minimalist furniture, bold accent colors, and a stylish contemporary vibe">
+          </div>
+          <div class="carousel-item">
+            <img src="Images/Home_page/sunlit_living.png" class="d-block w-100" alt="Sunlit living room with large windows, bright decor, and a cozy natural atmosphere">
+          </div>
+        </div>
+
+        <!-- arrows -->
+        <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev" aria-label="Previous slide">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next" aria-label="Next slide">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+      <!-- TEXT + VIDEO -->
+       <div class ="home-feature-col"></div>
+      <div class="card home-hero-card">
+        <div class="row home-feature-row">
+          <div class="col-md-6">
+            <h5 class="text-center">Designing beautiful spaces with nature in mind</h5>
+            <p>
+              It’s about creating environments that feel alive, calming,
+              and deeply connected to the rhythms of the natural world.
+              By blending organic materials and sustainable practices,
+              we bring nature into every home.
+            </p>
+            <h5>Our Creative Process</h5>
+            <ol>
+              <li>Ethical sourcing of raw materials.</li>
+              <li>Handcrafting by local artisans.</li>
+              <li>Eco-friendly finishing and polishing.</li>
+              <li>Plastic-free packaging and delivery.</li>
+            </ol>
+            <p class="industry-source">Learn more about industry standards at the <a href="https://sustainablefurnishings.org/" target="_blank">Sustainable Furnishings Council</a></p>
+          </div>
+          <div class="col-md-6 text-center">
+            <h6>Watch our story</h6>
+            <!--- Video Section --->
+            <div class="video-container">
+              <video controls>
+                <source src="Images/Video/Earthnest_Studio_Story.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
+
+          <!-- SUSTAINABILITY -->
+          <h4 class="sustainability-header">Sustainability</h4>
+          <div class="row sustainability-row">
+            <div class="col-md-4" aria-label="Eco-friendly materials feature">
+              <div class="circle mx-auto mb-1">🌱</div>
+              <p>Eco friendly materials</p>
+            </div>
+            <div class="col-md-4" aria-label="Ethical practices feature">
+              <div class="circle mx-auto mb-1">♻️</div>
+              <p>Ethical practices</p>
+            </div>
+            <div class="col-md-4" aria-label="Longevity design feature">
+              <div class="circle mx-auto mb-1">🛠</div>
+              <p>Designed for longevity</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<footer class="footer">
+  <p>&copy; 2024 Earthnest Studio. All rights reserved.</p> 
+</footer>
+
+
+</body>
+</html>

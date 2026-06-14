@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Add Product</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</head>
+
+<body class="add-page">
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    
+      <a class="navbar-brand" href="index.html">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Earthnest Logo" class="navbar-logo d-inline-block align-top">
+        Earthnest Studio
+        <span class="tagline d-block">Nature’s Artistry for Your Home</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="collections.php">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="wall-art.php">Wall Art</a></li>
+          <li class="nav-item"><a class="nav-link" href="sculptures.php">Sculptures</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <!-- Read Aloud Feature integrated into menu to prevent orphan spacing -->
+          <li class="nav-item">
+            <button class="btn btn-outline-light btn-sm navbar-listen-btn" onclick="speakText('main')" aria-label="Read page content aloud">
+              🔊 Listen
+            </button>
+          </li>
+        </ul>
+      </div>
+    
+  </nav>
+
+<!--ADD FORM -->
+<main id="main">
+
+    <div class="form-section-card">
+        <h3>Add Product</h3> 
+        <p class ="text-center">Fill out the form below to add a new product to your collection.</p>
+        
+                <div class="form-content-column">
+                  <form action="php/saveProduct.php" method="post" enctype="multipart/form-data" class="contact-form">
+                      <!-- decor name -->
+                      <label for="decorName">Decor Name:</label>
+                      <input class="form-control" type="text" id="decorName" name="decorName"  required>
+
+                      <label for="category">Category:</label>
+                      <select class="form-select" id="category" name="category" required>
+                          <option value="">Select category</option>
+                          <option value="wall">Wall art</option>
+                          <option value="sculpture">Sculpture</option>
+                      </select>
+
+                      <!-- file upload -->
+                      <label for="photo">Upload photo:</label>
+                      <input class="form-control" type="file" id="photo" name="photo">
+
+                      <!-- alt text -->
+                      <label for="alt">Decor Description (alt text):</label>
+                      <input class="form-control" type="text" id="alt" name="alt">
+
+                      <button class="btn btn-primary mt-3" type="submit">Add Decor</button>
+                      <button type="button" class="btn btn-secondary mt-3" onclick="backToCollections()">Cancel</button>
+                  </form>
+                </div>
+             
+    </div>
+</main>
+
+
+
+
+<footer class="footer">
+  <p>&copy; 2024 Earthnest Studio. All rights reserved.</p> 
+</footer>
+
+
+</body>
+</html>
+<!-- 
+
+<label>Category:</label>
+<input class="form-control" type="text" id="category" name="category" placeholder="Enter category" required>
+
+
+The above code is for the add.html page, which includes a form to add new products to the collection. It has fields for decor name, category, and photo upload. The form is styled using Bootstrap and custom CSS. 
+<div class="container mt-5">
+  <h3 class="text-center">New decor</h3>
+
+  <div class="mx-auto" style="max-width:400px">
+    <input class="form-control mt-3" placeholder="Decor name">
+    <input class="form-control mt-3" placeholder="Category">
+    <button class="btn btn-primary mt-3 w-100">Add decor</button>
+  </div>
+</div>
+
+--->

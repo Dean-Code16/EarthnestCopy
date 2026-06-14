@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>About Earthnest Studio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script> 
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+     <nav class="navbar navbar-expand-lg">
+    
+      <a class="navbar-brand" href="index.html" aria-label="Earthnest Studio Home">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Earthnest Logo" class="navbar-logo d-inline-block align-top">
+        Earthnest Studio
+        <span class="tagline d-block">Nature’s Artistry for Your Home</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="collections.php">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="wall-art.php">Wall Art</a></li>
+          <li class="nav-item"><a class="nav-link" href="sculptures.php">Sculptures</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <!-- Read Aloud Feature integrated into menu to prevent orphan spacing -->
+          <li class="nav-item">
+            <button class="btn btn-outline-light btn-sm navbar-listen-btn" onclick="speakText('main')" aria-label="Read page content aloud">
+              🔊 Listen
+            </button>
+          </li>
+        </ul>
+      </div>
+    
+  </nav>
+
+
+  <main id="main" class="container mt-4 mb-5">
+
+    <!-- Main Content Container (Unified Jumbotron) -->
+    <div class="card">
+      <div class="row">
+
+         
+        <!-- About Section -->
+        <div class="col-12 mb-5">
+          <div class="about-hero-wrap">
+            <a href="index.html">
+              <img src="Images/Home_page/logo.jpg" alt="Earthnest Logo" class="about-hero-img">
+            </a>
+          </div>
+
+
+        
+          <h4 class="text-center">About Earthnest Studio</h4>
+          <p class="text-center">
+            We are a sustainable home decor studio passionate about creating 
+            beautiful functional spaces that respect people and the planet.
+            We value diversity, respect all cultures, and create designs for real people and homes.
+          </p>
+        </div>
+
+        <div class="row section-gap">
+          <!-- Social Media Section -->
+
+          <div class="col-md-6 mb-4">
+            <h5 class="text-center mb-4">Follow Us</h5>
+            <div class="row justify-content-center text-center">
+              <div class="col-4">
+                <div class="circle mx-auto mb-1" aria-label="Follow us on Twitter">
+                  <a href="https://www.twitter.com" target ="_blank" class="text-decoration-none">🐦</a>
+                </div>
+                <p>Twitter</p>
+              </div>
+              <div class="col-4">
+                <div class="circle mx-auto mb-1" aria-label="Follow us on Instagram">
+                  <a href="https://www.instagram.com" target ="_blank" class="text-decoration-none">📷</a>
+                </div>
+                <p>Instagram</p>
+              </div>
+              <div class="col-4">
+                <div class="circle mx-auto mb-1" aria-label="Follow us on Facebook">
+                  <a href="https://www.facebook.com"  target ="_blank"  class="text-decoration-none">📘</a>
+                </div>
+                <p>Facebook</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accessibility Section -->
+          <div class="col-md-6 mb-4">
+            <h5 class="text-center mb-3">Accessibility Features</h5>
+            <p>
+              We are committed to making our website accessible to all users, including those with disabilities. Our features include:
+            </p>
+            <ul class="mb-0">
+              <li>Text to speech reader</li>
+              <li>Alt text for images</li>
+              <li>Screen reader compatibility</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Acknowledgement Section -->
+        <div class="col-12 mt-4">
+          <h4 class="text-center">Acknowledgement of Country</h4>
+          <p class="text-center mb-0">
+            Earthnest studio would like to acknowledge the Traditional owners of Country throughout Australia. We pay our respects to Elders past, present and emerging. Recognising their continue connections to the land, waters, and culture on which we stand today.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 Earthnest Studio. All rights reserved.</p> 
+  </footer>
